@@ -15,7 +15,7 @@ export const metadata= {
   metadataBase: new URL("https://nipunnwedsmuskaan.invitearc.com/"),
 
   openGraph: {
-    title: "Nipunn & Muskaan wedding",
+    title: "Nipunn & Muskaan Wedding",
     description: "Join as they begin their forever. 10 & 11 Feb 2027",
     url: "https://nipunnwedsmuskaan.invitearc.com/",
     siteName: "InviteArc",
@@ -33,7 +33,7 @@ export const metadata= {
 
   twitter: {
     card: "summary_large_image",
-    title: "Nipunn & Muskaan wedding",
+    title: "Nipunn & Muskaan Wedding",
     description: "Join as they begin their forever. 10 & 11 Feb 2027",
     images: ["/og.jpg"],
   },
