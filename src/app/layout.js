@@ -16,7 +16,7 @@ export const metadata= {
 
   openGraph: {
     title: "Nipunn & Muskaan",
-    description: "Join as they begin their forever. 9, 10 & 11 Feb 2027",
+    description: "Join as they begin their forever. 10 & 11 Feb 2027",
     url: "https://nipunnwedsmuskaan.invitearc.com/",
     siteName: "InviteArc",
     images: [
@@ -34,7 +34,7 @@ export const metadata= {
   twitter: {
     card: "summary_large_image",
     title: "Nipunn & Muskaan",
-    description: "Join as they begin their forever. 9, 10 & 11 Feb 2027",
+    description: "Join as they begin their forever. 10 & 11 Feb 2027",
     images: ["/og.jpg"],
   },
 

@@ -51,7 +51,7 @@ export default function Events() {
         </h2>
 
         {/* Ring Ceremony */}
-        <div className="flex flex-col items-center justify-center">
+        {/* <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/bhajan_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-12 mt-14">
               <p className="  text-[40px] md:text-5xl lg:text-[50px] text-[#B35800] font-['Great_Vibes'] text-center ">
@@ -90,22 +90,9 @@ export default function Events() {
               <p className="text-[#8D6B2D] font-['Cormorant_Upright']  text-[18px] md:text-base lg:text-[25px] py-1">
                 Pool Side
               </p>
-              {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
-                UDMAN HOTELS & RESORTS
-              </p> */}
-              {/* <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
-                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur,
-                Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
-              </p> */}
+              
               <div className="flex flex-col items-center justify-center">
-                {/* <a
-                  href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond  tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
-                >
-                  Get Direction
-                </a> */}
+                
               </div>
             </div>
 
@@ -117,10 +104,10 @@ export default function Events() {
               />
             </Reveal>
           </div>
-        </div>
+        </div> */}
 
         {/* Haldi & Mehendi */}
-        <div className="flex flex-col items-center justify-center">
+        {/* <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/haldi_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <Reveal from="top" className="w-full">
               <img
@@ -167,22 +154,9 @@ export default function Events() {
               <p className="text-[#8D6B2D] font-['Cormorant_Upright']  text-[18px] md:text-base lg:text-[25px] py-1">
                 Pool Side
               </p>
-              {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
-                UDMAN HOTELS & RESORTS
-              </p> */}
-              {/* <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
-                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur,
-                Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
-              </p> */}
+              
               <div className="flex flex-col items-center justify-center">
-                {/* <a
-                  href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond  tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
-                >
-                  Get Direction
-                </a> */}
+                
               </div>
             </div>
 
@@ -194,7 +168,7 @@ export default function Events() {
               />
             </Reveal>
           </div>
-        </div>
+        </div> */}
 
         {/* Wedding */}
         <div className="flex flex-col items-center justify-center">
@@ -244,22 +218,9 @@ export default function Events() {
               <p className="text-white font-['Cormorant_Upright']  text-[18px] md:text-base lg:text-[25px] py-1">
                 Utsav Hall
               </p>
-              {/* <p className="text-[#FFE9C3] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
-                UDMAN HOTELS & RESORTS
-              </p>
-              {/* <p className="text-white eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
-                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur,
-                Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
-              </p> */}
+              
               <div className="flex flex-col items-center justify-center">
-                {/* <a
-                  href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond  tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
-                >
-                  Get Direction
-                </a> */}
+                
               </div>
             </div>
 
